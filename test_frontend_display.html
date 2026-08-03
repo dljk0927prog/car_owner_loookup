@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>前端显示逻辑测试</title>
+</head>
+<body>
+    <h2>🔍 前端显示逻辑测试</h2>
+    
+    <div id="recognitionContent">请先进行扫描</div>
+    <div id="recognitionConfidence">0%</div>
+    
+    <button onclick="testDisplay()">测试显示逻辑</button>
+    
+    <script>
+        function testDisplay() {
+            // 模拟服务器返回的数据
+            const data = {
+                success: true,
+                recognition_type: 'plate',
+                recognition_content: 'PPU5500',
+                confidence: 1,
+                owner_data: {
+                    name: 'Desmond Liew',
+                    license_plate: 'PPU5500',
+                    phone: '0189501548',
+                    registered_at: '2025-10-07 10:24:13'
+                },
+                message: '车牌识别成功并找到车主信息'
+            };
+            
+            const recognitionContent = document.getElementById('recognitionContent');
+            const recognitionConfidence = document.getElementById('recognitionConfidence');
+            
+            console.log('原始数据:', data);
+            
+            // 模拟前端显示逻辑
+            recognitionContent.textContent = data.recognition_content;
+            console.log('设置recognition_content:', data.recognition_content);
+            
+            // 修复置信度显示问题
+            let confidence = data.confidence;
+            if (confidence > 1) {
+                confidence = Math.round(confidence);
+            } else {
+                confidence = Math.round(confidence * 100);
+            }
+            recognitionConfidence.textContent = confidence + '%';
+            console.log('设置置信度:', confidence + '%');
+            
+            // 如果有车主数据，显示额外信息
+            if (data.owner_data) {
+                recognitionContent.textContent += ' (已找到车主)';
+                console.log('添加车主信息后的内容:', recognitionContent.textContent);
+            } else if (data.message) {
+                recognitionContent.textContent += ' (' + data.message + ')';
+                console.log('添加消息后的内容:', recognitionContent.textContent);
+            }
+            
+            console.log('最终显示内容:', recognitionContent.textContent);
+        }
+    </script>
+</body>
+</html>
