@@ -147,7 +147,7 @@ That’s it — you can start using the system right away.
 
 ## 🖼️ Project Screenshots
 
-Camera / face-enrollment screens are omitted here for privacy. Capture non-camera UI shots and drop them into `assets/screenshots/`.
+Camera / face-enrollment screens are omitted here for privacy.
 
 | Admin Login | Owners Dashboard |
 |---|---|
@@ -157,15 +157,11 @@ Camera / face-enrollment screens are omitted here for privacy. Capture non-camer
 |---|---|
 | ![Add Car Owner](assets/screenshots/add-owner.png) | ![Owner Search](assets/screenshots/owner-search.png) |
 
-| User Manual |
-|---|
-| ![User Manual](assets/screenshots/manual.png) |
-
 ---
 
 ## 🎬 Demo Video
 
-Demo video coming soon.
+👉 **[Watch Demo Video](https://drive.google.com/file/d/1Kjd-xESU3s2zlqsWJBUnhURh5OdwrU0f/view?usp=sharing)**
 
 ---
 
@@ -173,6 +169,7 @@ Demo video coming soon.
 
 | Resource | Link |
 |---|---|
+| 🎬 Demo Video | [Watch](https://drive.google.com/file/d/1Kjd-xESU3s2zlqsWJBUnhURh5OdwrU0f/view?usp=sharing) |
 | 💻 Local (XAMPP) | `http://localhost/car_owner_loookup/` |
 | 📦 GitHub Repository | [dljk0927prog/car_owner_loookup](https://github.com/dljk0927prog/car_owner_loookup) |
 
